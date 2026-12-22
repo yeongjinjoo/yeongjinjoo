@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="222" viewBox="0 0 1080 222" role="img" aria-labelledby="label">
+<title id="label">세 가지 검증 사례</title>
+<rect width="1080" height="222" rx="18" fill="#112b3e"/>
+<path d="M360 35v152M720 35v152" stroke="#426073"/>
+<g font-family="Arial,Malgun Gothic,sans-serif">
+<g font-weight="bold" font-size="16" letter-spacing="2" fill="#85dfcf">
+<text x="36" y="48">01　DATA ANALYSIS</text><text x="396" y="48">02　AUTOMATION</text><text x="756" y="48">03　MODEL QA</text></g>
+<g fill="#fcfcf9" font-size="48" font-weight="bold">
+<text x="36" y="114">52,830</text><text x="396" y="114">1 KRW</text><text x="756" y="114">75 / 114</text></g>
+<g font-size="20" fill="#e0e9f0"><text x="36" y="158">주거화재 기록을 추려</text><text x="36" y="187">229개 시군구로 집계</text>
+<text x="396" y="158">가상 주문 보고서에 넣은</text><text x="396" y="187">1원 오차를 독립 감사로 탐지</text>
+<text x="756" y="158">반응 고객 114명 중 모델이</text><text x="756" y="187">놓친 75명을 따로 확인</text></g></g></svg>
