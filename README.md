@@ -15,6 +15,18 @@
 | [Company Agent](https://github.com/yeongjinjoo/company-agent) | 기업 문서를 만들 때 자료 분석, 초안 작성, 검수 담당자가 주고받을 정보와 절차를 정했습니다. [검토 규칙](https://github.com/yeongjinjoo/company-agent/blob/main/workflow.md) |
 | [자리봄](https://github.com/yeongjinjoo/jaribom) | 매진 열차를 확인할 때 늦게 도착한 응답을 제외하고 중복 알림을 차단합니다. [빈자리 알림 체험](https://yeongjinjoo.github.io/jaribom/) |
 
+## 네이버 블로그 최근 글
+
+[전체 글을 주제별로 보기](https://github.com/yeongjinjoo/ai-learning-blog#readme) · [네이버 블로그](https://blog.naver.com/study_611) · [도해와 퀴즈](https://yeongjinjoo.github.io/ai-learning-blog/)
+
+<!-- latest -->
+- 2026-12-22 · [도서관에서 책 찾듯이 문장을 읽는 AI셀프 어텐션과 멀티헤드 어텐션(AI입문 11편)-마무리](https://blog.naver.com/study_611/224527140520)
+- 2026-12-22 · [문제를 풀 때마다 오픈북을 다시 펴는 AI어텐션과 트랜스포머(Transformer)(AI 입문 10편)](https://blog.naver.com/study_611/224527122759)
+- 2026-12-21 · [［AI와 철학적 대화］ 전원이 꺼지면 멈추는 두 존재: 원자에서 시작해 '행성급 컴퓨터'의 끝까지](https://blog.naver.com/study_611/224525058628)
+- 2026-09-08 · [순환신경망 RNN 쉽게, seq2seq 장기의존성 (AI 입문 9편)](https://blog.naver.com/study_611/224405198962)
+- 2026-09-07 · [합성곱 신경망 쉽게, DCGAN CycleGAN (AI 입문 8편)](https://blog.naver.com/study_611/224404051265)
+<!-- /latest -->
+
 ## 결과를 다시 확인하는 방법
 
 **목표와 기준 설정 → 구현·분석 → 별도 검토 → 수정 후 재검사 → 직접 최종 판단**
