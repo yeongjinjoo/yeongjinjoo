@@ -26,5 +26,5 @@ def refresh(data, root=Path(".")):
 
 
 if __name__ == "__main__":
-    with urlopen("https://raw.githubusercontent.com/yeongjinjoo/ai-learning-blog/main/latest.json", timeout=20) as response:
+    with urlopen("https://raw.githubusercontent.com/yeongjinjoo/data-analysis-studio/main/learning/ai-blog/latest.json", timeout=20) as response:
         refresh(response.read(20000))
