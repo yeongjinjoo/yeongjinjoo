@@ -6,9 +6,9 @@
 
 ## 현장실습과 개인 프로젝트에서 바꾼 업무
 
-### 특허 조사 · WIPS CLIP과 MCP 활용
+### 윈텔립스 특허 검색 · WIPSCLIP 활용
 
-현장실습에서 MCP(Model Context Protocol)를 통해 WIPS CLIP의 특허 검색·조회 기능을 활용했습니다. 특허 정보를 반복해서 찾는 데 드는 시간을 줄이고, 필요한 문헌과 세부 정보를 더 정확하게 확인하는 데 초점을 맞췄습니다.
+현장실습에서 **윈텔립스(WINTELIPS) 자체 MCP인 WIPSCLIP**을 사용해 윈텔립스에서 특허를 검색했습니다. 특허 정보를 반복해서 찾는 데 드는 시간을 줄이고, 필요한 문헌과 세부 정보를 더 정확하게 확인하는 데 초점을 맞췄습니다.
 
 ### [KoreaStock](https://github.com/yeongjinjoo/koreastock) · AWS 배포와 자동 운영
 
