@@ -26,6 +26,8 @@
 3. **품질 평가** — 뉴스 제목 표본에서 동의어 적용 전후 검색 필터 재현율을 비교했습니다. 관련 제목 127건 중 찾아낸 건수가 81건에서 95건으로 늘었습니다.
 4. **운영 관리** — [SQLite 집계](https://github.com/yeongjinjoo/my-radar-public/blob/main/server/store.mjs)로 최근 30일의 실행·실패·결과 건수와 사용자 평가를 요청별로 확인하게 했습니다.
 
+**AI 기술 선정 경험** — My Radar에서 LangChain과 LangGraph의 적용 가능성을 검토했습니다. 요청 한 건을 정해진 형식으로 변환하는 현재 기능에는 Claude API 직접 연동을 선택했습니다. [기술 선택 근거](https://github.com/yeongjinjoo/my-radar-public/blob/main/README.md)에 검색 도구 선택과 재검색 흐름이 복잡해질 때 비교할 품질·비용 지표를 정리했습니다.
+
 ### 현업에 적용할 때 검토한 두 가지 문제
 
 - **[문서 작성과 승인](https://github.com/yeongjinjoo/data-analysis-studio/tree/main/examples/document-qa)** — AI 문서 작성 과정에서 작성자와 검토자의 역할을 나눴습니다. Python으로 ‘상담 24건’이 ‘24명’으로 바뀐 오류를 찾고, 수치의 맥락은 사람이 검토하도록 설계했습니다.
